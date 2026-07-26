@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![Dashboard](healthcare%20dashboard%20.png.png)
+![Dashboard](dashboard.png)
 
 ---
 

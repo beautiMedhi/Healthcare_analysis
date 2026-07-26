@@ -70,10 +70,4 @@ Some ideas to extend this project include:
 
 ---
 
-## Author
 
-**Beauti Medhi**
-
-Electronics and Communication Engineering, NIT Silchar
-
-Interested in Data Analytics, Machine Learning, and Software Development.
